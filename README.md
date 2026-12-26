@@ -134,8 +134,6 @@ The notebook includes:
 
 The SQL file `customer_churn_retentionanalytics.sql` contains ten analytical queries covering revenue, discounts, product ratings, shipping, subscriptions, customer segments, product popularity, repeat buyers, and age-group revenue.
 
-The SQL uses MySQL syntax, including common table expressions and window functions. Read [`docs/sql_analysis.md`](docs/sql_analysis.md) for the purpose of each query and execution notes.
-
 ## Power BI Dashboard
 
 Open `customer_churn_retention_dashboard.pbix` using Power BI Desktop.
@@ -225,7 +223,7 @@ Open `customer_churn_analytics.ipynb` and run the cells in order. The notebook l
 5. Select the `customer_behavior` database and execute the analytical queries.
 6. Open the Power BI PBIX file and configure/refresh its data source as needed.
 
-**Execution note:** The SQL script includes database creation and table queries. The `customer` table itself is created by the notebook's `DataFrame.to_sql()` step. Run the notebook before running the analysis queries. Also review the script's initial `DROP TABLE customer_shopping_behavior;` statement: it is unguarded and refers to a different table, so it may fail if that table does not exist. See [`docs/sql_analysis.md`](docs/sql_analysis.md).
+**Execution note:** The SQL script includes database creation and table queries. The `customer` table itself is created by the notebook's `DataFrame.to_sql()` step. Run the notebook before running the analysis queries. Also review the script's initial `DROP TABLE customer_shopping_behavior;` statement: it is unguarded and refers to a different table, so it may fail if that table does not exist.
 
 ## Key Data Preparation Notes
 
@@ -235,7 +233,6 @@ Open `customer_churn_analytics.ipynb` and run the cells in order. The notebook l
 - `promo_code_used` is dropped from the prepared DataFrame before it is loaded into MySQL.
 - The SQL analysis expects the cleaned table to contain the fields it references, including `age_group` and `purchase_amount_(usd)`.
 
-More detail is available in [`docs/methodology.md`](docs/methodology.md).
 
 ## Insights and Business Applications
 
