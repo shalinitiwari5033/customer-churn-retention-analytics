@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+.venv/
+
+# SQL Details
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
